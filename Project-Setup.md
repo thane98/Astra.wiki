@@ -1,4 +1,3 @@
-# Introduction
 **This wiki assumes you have already extracted data from your version of Engage. You can do this using Ryujinx, Yuzu, or various Switch dumping tools.**
 
 Astra projects tell the editor where to find your mod's data. Currently, two types of projects are supported:
