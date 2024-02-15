@@ -16,5 +16,5 @@ From the Astra home screen, click "New" to create a new project.
     * **LayeredFS Only**: Edit and replace bundle files directly.
 * **Data Path**: Where to put your files. For LayeredFS Only this should be the root of the LayeredFS directory for Engage. For Cobalt, this should be `sd://engage/mods/{your mod name}/Data`.
 * **(COBALT ONLY) Patch Path**: Your mod's Cobalt patch directory. This should be `sd://engage/mods/{your mod name}/patches`.
-* **(OPTIONAL, COBALT ONLY) Output MSBT**: Message archive to use when Astra creates new text data entries. If you use Cobalt's MSBT patching, Astra will detect available files and let you select one.
+* **(OPTIONAL, COBALT ONLY) Output MSBT**: MSBT to use when Astra creates new text data entries (either an unbundled MSBT file or text output from [astra-msbt](https://github.com/thane98/astra-msbt)). If you use Cobalt's MSBT patching, Astra will detect available files and let you select one.
 * Localization Options: Which localization of the game to use. The first drop down is region. The second drop down is language.
