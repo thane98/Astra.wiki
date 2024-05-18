@@ -13,3 +13,6 @@ The path to your Cobalt directory. Astra will attempt to create new projects in 
 Example paths:
 * Switch SD Card: `{SD card drive}://engage/`
 * Ryujinx (Windows): `C:\Users\{your username}\AppData\Roaming\Ryujinx\sdcard\engage`
+
+### Additional Settings
+Some settings are not available in the UI currently. You can edit them directly through the settings file in your user folder. On Windows, you can find this at: `C:\Users\{your username}\AppData\Roaming\thane98\astra\config\config.yml`
