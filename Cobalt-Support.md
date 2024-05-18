@@ -10,7 +10,7 @@ This applies to all files that Astra touches in fe_assets_gamedata.
 Astra has two modes of support for MSBT / message files based.
 
 #### "Common" MSBTs
-MSBTs that are classified as "common" will be saved to the `msbt/message/{region dir}/{language dir}` path in your patches folder. "Common" MSBTs include:
+For MSBTs classified as "common", Astra will save edits to a single MSBT text file that you provide during project setup. Files classified as "common":
 1. All MSBTs you include in your Cobalt patches folder.
 1. accessories
 1. achieve
